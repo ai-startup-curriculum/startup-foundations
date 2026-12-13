@@ -134,6 +134,11 @@ to any reader — internal or external — that the one-pager is
 not trying to cover the unit-economics depth, and points at the
 owning pillar.
 
+**Deliverable B**: the one-pager itself, committed as
+`founder-numbers-one-pager.md`, in the code-block shape from
+chapter 07 — six headline rows in the three-value grammar, six
+sub-lines, the unit-economics deferral footer, under one page.
+
 ### Part C — the 90-second read test (about 15 min)
 
 Chapter 07 named a specific acceptance test: a reader should be
@@ -376,6 +381,8 @@ You have completed the exercise when:
 - [ ] The cadence commitment names when the weekly and monthly
       touches will happen and one specific failure mode you
       plan for.
+- [ ] The one-pager itself is committed as
+      `founder-numbers-one-pager.md` in the shared cadence folder.
 - [ ] The exercise write-up is committed as
       `mod-005-exercise-07-one-pager.md`.
 
