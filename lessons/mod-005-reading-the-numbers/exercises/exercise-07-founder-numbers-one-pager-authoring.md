@@ -259,6 +259,87 @@ The cadence commitment is what turns the one-pager from a
 one-time exercise into the actual weekly artifact chapter 07
 argued for.
 
+### Part G — the two-audience pass (about 45 min)
+
+Chapter 07 named the **two audiences** the one-pager serves
+with a single file — the internal operating team (Monday-
+Wednesday-Friday), and the external audience (candidate
+co-founder, candidate first hire, candidate investor). The
+specific test chapter 07 set: if the one-pager is honest for
+the internal use, it is appropriate for the external use; any
+place where the two requirements diverge is a signal the
+internal artifact is carrying self-serving language.
+
+This part fires that test. The failure mode it defends
+against — a one-pager that is quietly sanitised for external
+eyes while the operating team keeps a private second version
+that carries the real numbers — is not a hypothetical.
+Chapter 07's whole argument for the single-artifact design is
+that maintaining two versions in sync is the easiest way to
+end up with neither being current.
+
+Run two passes.
+
+**Pass 1 — read as a candidate investor (about 20 min).**
+Re-read the one-pager from the point of view of someone you
+have never met who is seeing these numbers for the first time
+at a first-round pitch meeting. For each of the six headline
+rows and each of the six sub-lines, ask:
+
+- Would I be comfortable this reader seeing this number as
+  written?
+- Is any value, zone label, target, or sub-line written more
+  favourably than the internal reality? Common patterns: a
+  runway number computed on a plan-case burn rather than the
+  trailing-three-month actual; a target that was never
+  committed on Monday; a GREEN zone label when the operating
+  team has already started talking about cuts.
+- Is anything missing that an outside reader needs to
+  interpret the number correctly? Common patterns: a cash
+  number without the date or source; a growth-rate row
+  without the cadence; a default-alive verdict without the
+  one-sentence reason.
+
+Record each item as a **two-audience flag**. Twelve pieces of
+content (six headline rows + six sub-lines) is a bounded
+list; walk all twelve, do not stop at the first flag.
+
+**Pass 2 — read as your Monday operating team (about 15 min).**
+For each flag from Pass 1, ask the inverse: if the item is
+rewritten to be appropriate externally, does the one-pager
+still carry the signal the internal team needs on Monday?
+Softening a RED zone to YELLOW for external eyes removes
+exactly the signal the internal team needs to drive cuts;
+dropping the default-alive reason leaves the operating team
+with a verdict and no defence next week. Chapter 07's
+position is explicit: if an outside reader cannot see the
+uncomfortable number, the operating team should not be
+seeing a prettier version of it either. Apply any fix to the
+**single** one-pager file — do not create a second
+external-copy version.
+
+If Pass 1 raised zero flags, the test still has to be run;
+write one sentence confirming the pass was performed and
+found nothing. Chapter 07's argument was that an empty flag
+list is a possible (and common) outcome once the one-pager
+has settled — the discipline is running the pass, not
+guaranteeing it surfaces an edit.
+
+If any fix was applied, re-run the 90-second read test from
+Part C (self-test is acceptable here) to confirm the edit
+did not break the read. The two-audience pass is not allowed
+to produce a one-pager that fails Part C's test.
+
+**Deliverable G**: a short reconciliation table in the
+exercise write-up listing each flag, the pass that raised
+it, and the fix applied to the one-pager. If Pass 1 raised
+no flags, one row noting the pass was run and found nothing
+suffices.
+
+| # | Row / sub-line | Flag (Pass 1 / Pass 2) | Fix |
+|---|---|---|---|
+| 1 | <row> | <what the pass surfaced> | <what changed on the one-pager> |
+
 ## Deliverable shape
 
 A **folder** — `founder-cadence/` (shared with mod-004, if
@@ -269,8 +350,8 @@ present) — containing at minimum:
 - `mod-005-exercise-07-one-pager.md` — the exercise write-up
   containing the provenance audit (Part A), the read-test note
   (Part C), the six-failure-mode check table (Part D), the
-  mod-004 interlock note (Part E), and the cadence commitment
-  (Part F).
+  mod-004 interlock note (Part E), the cadence commitment
+  (Part F), and the two-audience reconciliation table (Part G).
 
 The one-pager file (`founder-numbers-one-pager.md`) is the
 code-block shape from chapter 07's "An example one-pager" section
@@ -317,9 +398,17 @@ or, if mod-004 was not completed, a note to that effect>
 last-business-day touches with specific day and time, the source
 of truth for each line, and one named weekly-touch failure mode
 plus the defence>
+
+## Two-audience reconciliation
+| # | Row / sub-line | Flag (Pass 1 / Pass 2) | Fix |
+|---|---|---|---|
+| 1 | <row> | <what the pass surfaced> | <what changed on the one-pager> |
+
+<one line, if any fix was applied: the outcome of the re-run
+Part C read test confirming the edit did not break the read>
 ```
 
-Total length: 800–1300 words across the exercise write-up. The
+Total length: 900–1400 words across the exercise write-up. The
 one-pager itself stays under one page (roughly 200–350 words
 including all six sub-lines and the deferral footer).
 
@@ -381,6 +470,13 @@ You have completed the exercise when:
 - [ ] The cadence commitment names when the weekly and monthly
       touches will happen and one specific failure mode you
       plan for.
+- [ ] The two-audience pass was run (Pass 1 as candidate
+      investor, Pass 2 as the Monday operating team) and the
+      reconciliation table documents each flag and fix — or,
+      if no flags were raised, one row recording that the pass
+      was run and found nothing. Any fix was applied to the
+      single one-pager file, not to a second external-copy
+      version.
 - [ ] The one-pager itself is committed as
       `founder-numbers-one-pager.md` in the shared cadence folder.
 - [ ] The exercise write-up is committed as
@@ -411,6 +507,14 @@ You have completed the exercise when:
   refreshed is a stale artifact by the second week. The cadence
   commitment is what makes the one-pager the ongoing artifact
   chapter 07 argued for.
+- **Maintaining a sanitised external copy.** The first time the
+  two-audience pass surfaces an item that feels wrong to show
+  a candidate investor, the tempting fix is to build a second,
+  prettier version of the one-pager for external use and leave
+  the operating team's copy alone. Chapter 07 was explicit —
+  this is exactly the failure mode the single-artifact design
+  defends against. The fix goes on the single file, or the
+  uncomfortable number stays on it and both audiences see it.
 
 ## What good looks like
 
