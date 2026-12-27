@@ -340,6 +340,62 @@ suffices.
 |---|---|---|---|
 | 1 | <row> | <what the pass surfaced> | <what changed on the one-pager> |
 
+### Part H — the stage-transition note (about 15 min)
+
+Chapter 07 was explicit that the one-pager is the artifact a
+founder carries for the rest of their career at this stage —
+and that when the stage shifts (PRE-SEED → SEED, SEED →
+SERIES-A), one or more rows will change while the *shape*, the
+three-value grammar, the sub-line discipline, and the deferral-
+footer pattern stay the same. This part writes down, before the
+transition happens, which rows you expect to change and what
+signal would trigger the change. The parallel to exercise 06's
+stage-evolution note (Part F) is intentional: the one-pager
+inherits the North-Star evolution from exercise 06 and composes
+it with the evolution of the other five rows.
+
+Write **three-to-five sentences** on what you expect to change
+on this one-pager at your next stage transition. Cover each of:
+
+- **Which rows will likely change.** The North-Star often
+  evolves at mid-SEED (carry exercise 06's stage-evolution
+  note forward); the growth-rate cadence shifts from WoW to
+  MoM at post-PMF (chapter 03's cadence rule); the runway
+  zone thresholds tighten as the team grows; the unit-
+  economics deferral footer is retired once the finance-
+  fundraising pillar's unit-economics module lands and one or
+  more of CAC / LTV / payback / gross margin becomes a
+  weekly-tracked row.
+- **Which rows stay the same.** The six-row count, the three-
+  value grammar (current, prior, target), the sub-line
+  discipline, the deferral-footer pattern (even if its
+  contents shift), the 90-second read test, and the single-
+  file single-artifact rule for both audiences.
+- **The specific signal that would trigger the transition.**
+  A measurable number or event, named in advance, so the
+  change is not a gut call. Examples: *"paying-customer count
+  crosses 50 AND trailing-four-week average WoW growth is
+  below 3% — switch the growth-rate row to MoM";* *"SERIES-A
+  close — retire the unit-economics deferral footer and
+  assign the CAC-payback row";* *"team crosses 10 full-time
+  people — tighten the runway yellow-zone threshold from 12
+  months to 15."*
+
+This is not a commitment and does not change the current one-
+pager. It is a first-draft plan the mod-004 decision log will
+record when the row is actually updated at the transition —
+the forward-looking counterpart to exercise 06's stage-
+evolution note. Chapter 07's whole argument for a fixed shape
+is that pre-committing the trigger makes the row swap a
+scheduled update rather than a mid-quarter scramble; if the
+triggering signal and the swap are already written down, the
+transition week costs an hour instead of a week.
+
+**Deliverable H**: three-to-five sentences in the exercise
+write-up under a `Stage-transition note` heading, naming the
+rows expected to change, the rows that stay the same, and the
+specific signal that would trigger the change.
+
 ## Deliverable shape
 
 A **folder** — `founder-cadence/` (shared with mod-004, if
@@ -351,7 +407,8 @@ present) — containing at minimum:
   containing the provenance audit (Part A), the read-test note
   (Part C), the six-failure-mode check table (Part D), the
   mod-004 interlock note (Part E), the cadence commitment
-  (Part F), and the two-audience reconciliation table (Part G).
+  (Part F), the two-audience reconciliation table (Part G),
+  and the stage-transition note (Part H).
 
 The one-pager file (`founder-numbers-one-pager.md`) is the
 code-block shape from chapter 07's "An example one-pager" section
@@ -406,9 +463,16 @@ plus the defence>
 
 <one line, if any fix was applied: the outcome of the re-run
 Part C read test confirming the edit did not break the read>
+
+## Stage-transition note
+<three-to-five sentences — Part H: which rows will likely change
+at the next stage transition (with the North-Star evolution
+carried forward from exercise 06 Part F), which rows stay the
+same, and the specific measurable signal that would trigger
+the change>
 ```
 
-Total length: 900–1400 words across the exercise write-up. The
+Total length: 1000–1500 words across the exercise write-up. The
 one-pager itself stays under one page (roughly 200–350 words
 including all six sub-lines and the deferral footer).
 
@@ -477,6 +541,12 @@ You have completed the exercise when:
       was run and found nothing. Any fix was applied to the
       single one-pager file, not to a second external-copy
       version.
+- [ ] The stage-transition note is three-to-five sentences
+      naming the rows expected to change at the next stage
+      transition, the rows that stay the same, and the
+      specific measurable signal that would trigger the
+      change. The North-Star row's expected evolution is
+      consistent with exercise 06's stage-evolution note.
 - [ ] The one-pager itself is committed as
       `founder-numbers-one-pager.md` in the shared cadence folder.
 - [ ] The exercise write-up is committed as
